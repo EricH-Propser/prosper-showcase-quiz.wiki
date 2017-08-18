@@ -5,6 +5,6 @@ A loose notebook of ideas that could make this more fun:
 * Stat Tracking over multiple quizzes
 * Sound effects
 * Trash talk type of message that gets broadcast
-* score running total
-* seeing who is in the lead after each question
-* victory screen dramatic reveal
+* Show a user their score running total
+* Seeing who is in the lead after each question
+* Victory screen dramatic reveal
